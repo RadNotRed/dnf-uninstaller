@@ -11,7 +11,7 @@
     "typecheck": "bun --bun tsc --noEmit"
   },
   "devDependencies": {
-    "@tauri-apps/cli": "2.12.6",
+    "@tauri-apps/cli": "2.13.0",
     "prettier": "3.10.1",
     "typescript": "7.0.2"
   },
